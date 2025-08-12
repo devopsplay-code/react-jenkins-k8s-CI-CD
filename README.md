@@ -1,70 +1,51 @@
-# Getting Started with Create React App
+# 🚀 React Landing Page CI/CD Pipeline with Jenkins & Kubernetes
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Welcome to the **React Landing Page** automated deployment pipeline! 🎉
 
-## Available Scripts
+This project demonstrates a full **CI/CD workflow** using:
 
-In the project directory, you can run:
+- 🔄 Jenkins for automation  
+- 🐳 Docker for containerizing the React app  
+- 📦 Docker Hub for image registry  
+- ☸️ Kubernetes for deployment & scaling  
+- 🔐 SSH for secure remote deployment  
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## How It Works
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+1. **Clone** the React app repo from GitHub  
+2. **Build** a Docker image of the app  
+3. **Push** the image to Docker Hub  
+4. **Deploy** the updated image on Kubernetes using `kubectl` remotely  
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Pipeline Highlights
 
-### `npm run build`
+- Automated build and deployment triggered on code changes  
+- Secure handling of Docker Hub and SSH credentials 🔑  
+- Simple and clean Jenkins Declarative Pipeline script 🧑‍💻  
+- Uses `deployment.yaml` & `service.yaml` Kubernetes manifests  
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Usage
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. Make sure Jenkins has Docker installed and configured  
+2. Configure Jenkins credentials:  
+   - Docker Hub username/password  
+   - SSH private key to Kubernetes control plane  
+3. Update pipeline environment variables for your setup  
+4. Push code to trigger the pipeline and watch your app deploy!  
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Contact
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Built with ❤️ by **Sri Balaji DevOps**
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+⭐️ If you like this project, give it a star!
 
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
