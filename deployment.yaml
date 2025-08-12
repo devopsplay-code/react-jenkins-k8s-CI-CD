@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: react-landing-page-deployment
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: react-landing-page
+  template:
+    metadata:
+      labels:
+        app: react-landing-page
+    spec:
+      containers:
+      - name: react-landing-page-container
+        image: sribalajidevops/react-landing-page:latest
+        ports:
+        - containerPort: 80
